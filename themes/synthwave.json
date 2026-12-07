@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "id": "synthwave",
+  "label": "Synthwave",
+  "colours": {
+    "bg": "#120a20",
+    "bar": "#120a20",
+    "raise": "#1c1230",
+    "raise-hi": "#26183f",
+    "btn": "#231638",
+    "btn-hi": "#30204b",
+    "line": "#2d1d45",
+    "line-hi": "#432c66",
+    "text": "#f5e9ff",
+    "title": "#ff9ee6",
+    "dim": "#a894c2",
+    "faint": "#7a6696",
+    "accent": "#ff3ec8",
+    "accent-hi": "#ff8fe0",
+    "accent-line": "#6e1a58",
+    "accent-soft": "rgba(255,62,200,0.16)",
+    "good": "#5cf0c8",
+    "bad": "#ff5c7a",
+    "tip": "#090512"
+  },
+  "font": "IBM Plex Sans",
+  "titleFont": "Fira Code",
+  "size": 12,
+  "corners": 10,
+  "controlCorners": 4,
+  "border": 1,
+  "rowHeight": 21,
+  "titleHeight": 32,
+  "titleBar": "flat",
+  "rows": "fill",
+  "bars": "glass",
+  "caps": true,
+  "titleSpacing": 0.14,
+  "effects": {
+    "windowLight": "#7a3cff",
+    "edgeGlow": [
+      "#ff3ec8",
+      "#7a5cff",
+      "#21e6ff"
+    ]
+  },
+  "meName": "accent-hi",
+  "look": {
+    "opacity": 0.9,
+    "blur": 2
+  }
+}

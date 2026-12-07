@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "arcade",
+  "label": "Arcade",
+  "colours": {
+    "bg": "#050505",
+    "bar": "#0b0b0b",
+    "raise": "#0f0f0f",
+    "raise-hi": "#1a1a1a",
+    "btn": "#151515",
+    "btn-hi": "#242424",
+    "line": "#2a2a2a",
+    "line-hi": "#454545",
+    "text": "#f2f2f2",
+    "title": "#ffe600",
+    "dim": "#a8a8a8",
+    "faint": "#777777",
+    "accent": "#ffe600",
+    "accent-hi": "#fff27a",
+    "accent-line": "#6b6100",
+    "accent-soft": "rgba(255,230,0,0.16)",
+    "good": "#3dff6e",
+    "bad": "#ff3d5a",
+    "tip": "#000000"
+  },
+  "font": "Fira Code",
+  "size": 11.5,
+  "corners": 0,
+  "controlCorners": 0,
+  "border": 2,
+  "rowHeight": 19,
+  "titleHeight": 28,
+  "titleBar": "fill",
+  "rows": "row",
+  "caps": true,
+  "titleSpacing": 0.2,
+  "meName": "accent",
+  "look": {
+    "opacity": 1,
+    "blur": 0
+  }
+}

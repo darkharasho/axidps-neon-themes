@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "id": "cyber",
+  "label": "Cyber",
+  "colours": {
+    "bg": "#061014",
+    "bar": "#061014",
+    "raise": "#0b1a20",
+    "raise-hi": "#10252d",
+    "btn": "#0e2129",
+    "btn-hi": "#15313c",
+    "line": "#123039",
+    "line-hi": "#1d4a57",
+    "text": "#dff9ff",
+    "title": "#00f0ff",
+    "dim": "#7fa9b5",
+    "faint": "#557a85",
+    "accent": "#00f0ff",
+    "accent-hi": "#8ff8ff",
+    "accent-line": "#0a5a63",
+    "accent-soft": "rgba(0,240,255,0.14)",
+    "good": "#4dff9a",
+    "bad": "#ff3d8b",
+    "tip": "#030a0d"
+  },
+  "font": "Fira Code",
+  "titleFont": "Fira Code",
+  "size": 11.5,
+  "corners": 2,
+  "controlCorners": 0,
+  "border": 1,
+  "rowHeight": 20,
+  "titleHeight": 28,
+  "titleBar": "line",
+  "rows": "line",
+  "caps": true,
+  "titleSpacing": 0.18,
+  "effects": {
+    "titleSeam": [
+      "#ff3d8b",
+      "#0a5a63"
+    ]
+  },
+  "look": {
+    "opacity": 0.88,
+    "blur": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "darkharasho.neon-themes",
+  "name": "Neon themes",
+  "version": "1.0.0",
+  "author": "darkharasho",
+  "api": 2,
+  "summary": "Bright retro neon themes",
+  "windows": [],
+  "themes": [
+    "themes/synthwave.json",
+    "themes/arcade.json",
+    "themes/cyber.json"
+  ]
+}
